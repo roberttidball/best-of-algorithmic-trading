@@ -548,6 +548,12 @@ projects:
     category: libraries-api
     labels: ["rust"]
 
+  - name: FXMacroData
+    homepage: "https://fxmacrodata.com"
+    resource: True
+    category: libraries-api
+    description: "Macroeconomic, central-bank, FX spot, calendar, COT and commodities APIs for FX research and trading workflows."
+
   - name: PredScope
     homepage: "https://predscope.com"
     resource: True
